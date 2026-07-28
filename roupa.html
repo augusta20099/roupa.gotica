@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loja Alternativa - Roupas e Acessórios</title>
+    <style>
+        /* Estilos Globais e Acessibilidade (Baixa Visão) */
+        body {
+            background-color: #000000;
+            color: #FFD700; /* Dourado */
+            font-family: Arial, sans-serif;
+            font-size: 26px;
+            line-height: 1.6;
+            margin: 0;
+            padding: 20px;
+            overflow-x: hidden;
+            position: relative;
+        }
+
+        /* Animações CSS */
+
+        /* 1. Morcegos voando de um lado para o outro */
+        .morcego {
+            position: fixed;
+            font-size: 40px;
+            z-index: 1000;
+            pointer-events: none; /* Não interfere nos cliques */
+            animation: voar 10s linear infinite;
+        }
+
+        .morcego-1 {
+            top: 15%;
+            animation-duration: 8s;
+            animation-delay: 0s;
+        }
+
+        .morcego-2 {
+            top: 60%;
+            animation-duration: 12s;
+            animation-delay: 4s;
+        }
+
+        @keyframes voar {
+            0% {
+                left: -10%;
+                transform: translateY(0px) scaleX(1);
+            }
+            50% {
+                transform: translateY(-30px) scaleX(1);
+            }
+            100% {
+                left: 110%;
+                transform: translateY(0px) scaleX(1);
+            }
+        }
+
+        /* 2. Caveira animada no topo */
+        .caveira-topo {
+            display: inline-block;
+            font-size: 60px;
+            animation: flutuarECor 3s ease-in-out infinite alternate;
+        }
+
+        @keyframes flutuarECor {
+            0% {
+                transform: translateY(0) scale(1);
+            }
+            100% {
+                transform: translateY(-15px) scale(1.1);
+            }
+        }
+
+        /* Cabeçalho */
+        header {
+            text-align: center;
+            border-bottom: 4px solid #FFD700;
+            padding-bottom: 20px;
+            margin-bottom: 30px;
+        }
+
+        h1 {
+            font-size: 50px;
+            margin: 10px 0;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        h2 {
+            font-size: 38px;
+            border-bottom: 2px solid #FFD700;
+            padding-bottom: 5px;
+            margin-top: 40px;
+        }
+
+        /* Menu de Navegação */
+        nav ul {
+            list-style: none;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            color: #FFD700;
+            font-size: 30px;
+            font-weight: bold;
+            text-decoration: underline;
+            padding: 10px 15px;
+        }
+
+        nav a:focus, nav a:hover {
+            background-color: #FFD700;
+            color: #000000;
+            outline: 4px solid #FFFFFF;
+        }
+
+        /* Grid de Produtos */
+        .grid-produtos {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 40px;
+            justify-content: center;
+            margin-top: 20px;
+        }
+
+        .card-produto {
+            border: 3px solid #FFD700;
+            padding: 20px;
+            width: 320px;
+            text-align: center;
+            background-color: #050505;
+        }
+
+        .imagem-produto {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            border: 2px solid #FFD700;
+            margin-bottom: 15px;
+        }
+
+        .preco {
+            font-size: 32px;
+            font-weight: bold;
+            margin: 15px 0;
+            display: block;
+        }
+
+        /* Botão Adaptado */
+        .botao-comprar {
+            background-color: #000000;
+            color: #FFD700;
+            border: 3px solid #FFD700;
+            font-size: 26px;
+            font-weight: bold;
+            padding: 15px 20px;
+            cursor: pointer;
+            width: 100%;
+        }
+
+        .botao-comprar:focus, .botao-comprar:hover {
+            background-color: #FFD700;
+            color: #000000;
+        }
+
+        /* Rodapé */
+        footer {
+            margin-top: 60px;
+            border-top: 3px solid #FFD700;
+            padding-top: 20px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="morcego morcego-1" aria-hidden="true">🦇</div>
+    <div class="morcego morcego-2" aria-hidden="true">🦇</div>
+
+    <header>
+        <div class="caveira-topo" aria-hidden="true">💀</div>
+        <h1>Estilo Subterrâneo</h1>
+        <nav aria-label="Navegação Principal">
+            <ul>
+                <li><a href="#roupas">Roupas</a></li>
+                <li><a href="#acessorios">Acessórios</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="roupas">
+            <h2>Roupas Alternativas ☠️</h2>
+            <div class="grid-produtos">
+                
+                <article class="card-produto">
+                    <img src="https://via.placeholder.com/300x250/111111/FFD700?text=Jaqueta+Dark" alt="Jaqueta de couro preta estilo dark" class="imagem-produto">
+                    <h3>Jaqueta de Couro Dark</h3>
+                    <span class="preco">R$ 280,00</span>
+                    <button class="botao-comprar">Comprar Jaqueta</button>
+                </article>
+
+                <article class="card-produto">
+                    <img src="https://via.placeholder.com/300x250/111111/FFD700?text=Camiseta+Gótica" alt="Camiseta preta larga com estampa gótica" class="imagem-produto">
+                    <h3>Camiseta Gótica Oversized</h3>
+                    <span class="preco">R$ 95,00</span>
+                    <button class="botao-comprar">Comprar Camiseta</button>
+                </article>
+
+                <article class="card-produto">
+                    <img src="https://via.placeholder.com/300x250/111111/FFD700?text=Calça+Punk" alt="Calça preta estilo punk com tiras" class="imagem-produto">
+                    <h3>Calça Cargo Punk</h3>
+                    <span class="preco">R$ 190,00</span>
+                    <button class="botao-comprar">Comprar Calça</button>
+                </article>
+
+            </div>
+        </section>
+
+        <section id="acessorios">
+            <h2>Acessórios 🦇</h2>
+            <div class="grid-produtos">
+                
+                <article class="card-produto">
+                    <img src="https://via.placeholder.com/300x250/111111/FFD700?text=Colar+Caveira" alt="Colar prateado em formato de caveira" class="imagem-produto">
+                    <h3>Colar de Caveira</h3>
+                    <span class="preco">R$ 50,00</span>
+                    <button class="botao-comprar">Comprar Colar</button>
+                </article>
+
+                <article class="card-produto">
+                    <img src="https://via.placeholder.com/300x250/111111/FFD700?text=Cinto+com+Spikes" alt="Cinto de couro preto com espinhos metalizados" class="imagem-produto">
+                    <h3>Cinto de Spikes</h3>
+                    <span class="preco">R$ 75,00</span>
+                    <button class="botao-comprar">Comprar Cinto</button>
+                </article>
+
+                <article class="card-produto">
+                    <img src="https://via.placeholder.com/300x250/111111/FFD700?text=Anel+Morcego" alt="Anel grande detalhado em forma de morcego" class="imagem-produto">
+                    <h3>Anel de Morcego</h3>
+                    <span class="preco">R$ 40,00</span>
+                    <button class="botao-comprar">Comprar Anel</button>
+                </article>
+
+            </div>
+        </section>
+    </main>
+
+    <footer id="contato">
+        <h2>Atendimento e Contato ☠️</h2>
+        <p><strong>Telefone / WhatsApp:</strong> (11) 99999-9999</p>
+        <p><strong>E-mail:</strong> contato@estilosubterraneo.com.br</p>
+    </footer>
+
+</body>
+</html>
+       
+
+      
